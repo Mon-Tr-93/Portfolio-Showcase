@@ -18,3 +18,7 @@ My personal website in Arabic and English: who I am, the projects I've built and
 HTML · CSS · JavaScript, with no libraries. Hosted on [MobServe](https://github.com/Mon-Tr-93/MobServe-Showcase).
 
 The source code is private.
+
+---
+
+🗂️ [See all my projects](https://montr.mobserver.dev) · [GitHub profile](https://github.com/Mon-Tr-93)
