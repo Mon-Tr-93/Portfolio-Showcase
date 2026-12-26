@@ -2,7 +2,7 @@
 
 My personal website in Arabic and English: who I am, the projects I've built and the skills I'm learning as a cybersecurity student.
 
-[Open my portfolio](https://portfolio.mobserver.dev) · [See all my projects](https://montr.mobserver.dev)
+[Open my portfolio](https://portfolio.mobserver.dev)
 
 ![Portfolio home page](preview.png)
 
@@ -21,4 +21,4 @@ The source code is private.
 
 ---
 
-[See all my projects](https://montr.mobserver.dev) · [GitHub profile](https://github.com/Mon-Tr-93)
+[GitHub profile](https://github.com/Mon-Tr-93)
