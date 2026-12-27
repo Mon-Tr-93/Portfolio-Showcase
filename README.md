@@ -2,7 +2,7 @@
 
 My personal website in Arabic and English: who I am, the projects I've built and the skills I'm learning as a cybersecurity student.
 
-[Open my portfolio](https://portfolio.mobserver.dev)
+[Open my portfolio](https://montrx.net)
 
 ![Portfolio home page](preview.png)
 
@@ -11,7 +11,7 @@ My personal website in Arabic and English: who I am, the projects I've built and
 - **Arabic and English.** Switch languages in one tap, with right-to-left and left-to-right layouts.
 - **Light and dark themes.**
 - **Projects and skills** in one place, with links to each live project.
-- **10 alternative designs.** The same content as a terminal, a newspaper, a desktop, a CV, a bento grid, a code editor, docs, case studies, an API and an index. [Browse the templates](https://portfolio.mobserver.dev/templates/).
+- **10 alternative designs.** The same content as a terminal, a newspaper, a desktop, a CV, a bento grid, a code editor, docs, case studies, an API and an index. [Browse the templates](https://montrx.net/templates/).
 
 ## Built with
 
